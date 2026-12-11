@@ -159,6 +159,7 @@ body.show-ph .ph{background:rgba(199,162,115,.38);box-shadow:0 0 0 2px rgba(199,
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(56px,7vw,104px)}
 .hero .eyebrow{color:var(--sand)}
 .hero h1{font-size:var(--step-4);text-transform:uppercase;margin:18px 0 24px}
+.hero .h1-kicker{display:block;margin-bottom:18px;text-transform:uppercase;line-height:1.4}
 .hero h1 em{font-style:normal;color:var(--sand)}
 .hero p.lead{font-size:var(--step-1);line-height:1.45;max-width:34ch;opacity:.9}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
@@ -215,6 +216,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 .service:nth-child(even){padding-left:40px}
 .service h3{font-size:var(--step-2);text-transform:uppercase}
 .service .dur{font-size:var(--step--1);font-weight:700;color:var(--muted);white-space:nowrap;padding-top:6px;font-variant-numeric:tabular-nums}
+.service .more{grid-column:1/-1;font-size:var(--step--1);font-weight:700;text-decoration-color:var(--sand);text-underline-offset:4px}
 .service p{grid-column:1/-1;color:var(--muted);max-width:48ch}
 @media (max-width:820px){.services{grid-template-columns:1fr}.service:nth-child(odd),.service:nth-child(even){padding-left:0;padding-right:0;border-right:0}}
 
@@ -330,8 +332,7 @@ footer{background:var(--espresso-deep);color:rgba(239,237,232,.8);font-size:var(
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
       <div>
-        <p class="eyebrow">Fisioterapia · Readaptación · Ejercicio terapéutico</p>
-        <h1 id="hero-title">Vuelve a moverte <em>sin dolor</em> y mejor que antes.</h1>
+        <h1 id="hero-title"><span class="eyebrow h1-kicker">Clínica de fisioterapia en Úbeda</span>Vuelve a moverte <em>sin dolor</em> y mejor que antes.</h1>
         <p class="lead">Tratamos la lesión y te enseñamos a moverte para que no vuelva. Sesiones individuales, con un plan totalmente personalizado desde el primer día, en Úbeda, Jaén.</p>
         <div class="ctas">
           <a class="btn btn-solid" href="https://app.clinua.com/reservar/excellent-movement" target="_blank" rel="noopener">Pedir primera valoración</a>
@@ -385,12 +386,12 @@ footer{background:var(--espresso-deep);color:rgba(239,237,232,.8);font-size:var(
       </div>
       <div class="services">
         <article class="service"><h3>Fisioterapia musculoesquelética</h3></article>
-        <article class="service"><h3>Readaptación de lesiones y ejercicio terapéutico</h3></article>
+        <article class="service"><h3>Readaptación de lesiones y ejercicio terapéutico</h3><a class="more" href="/fisioterapia-deportiva-ubeda/">Más información →</a></article>
         <article class="service"><h3>Valoración ecográfica</h3></article>
-        <article class="service"><h3>Fisioterapia invasiva</h3><p>Punción seca, electropunción, neuromodulación, EPI.</p></article>
-        <article class="service"><h3>Tratamiento de ATM</h3><p>Bruxismo.</p></article>
+        <article class="service"><h3>Fisioterapia invasiva</h3><p>Punción seca, electropunción, neuromodulación, EPI.</p><a class="more" href="/puncion-seca-epi-ubeda/">Más información →</a></article>
+        <article class="service"><h3>Tratamiento de ATM</h3><p>Bruxismo.</p><a class="more" href="/atm-bruxismo-ubeda/">Más información →</a></article>
         <article class="service"><h3>Tratamiento pre y post operatorio</h3></article>
-        <article class="service"><h3>Ondas de choque</h3></article>
+        <article class="service"><h3>Ondas de choque</h3><a class="more" href="/ondas-de-choque-ubeda/">Más información →</a></article>
         <article class="service"><h3>Presoterapia</h3></article>
       </div>
     </div>
@@ -497,7 +498,7 @@ footer{background:var(--espresso-deep);color:rgba(239,237,232,.8);font-size:var(
       <p style="margin-top:10px">Av. de la Loma de Úbeda, Bajo 5 · 23400 Úbeda (Jaén)</p>
     </div>
     <nav aria-label="Pie de página">
-      <a href="#servicios">Servicios</a><a href="#reserva">Reserva</a>
+      <a href="#servicios">Servicios</a><a href="/fisioterapia-deportiva-ubeda/">Fisioterapia deportiva</a><a href="/puncion-seca-epi-ubeda/">Punción seca y EPI</a><a href="/atm-bruxismo-ubeda/">ATM y bruxismo</a><a href="/ondas-de-choque-ubeda/">Ondas de choque</a><a href="#reserva">Reserva</a>
     </nav>
     <div style="display:flex;gap:20px;align-items:center;margin-top:4px">
       <a href="https://www.instagram.com/excellentmovement_fisioterapia" target="_blank" rel="noopener" aria-label="Instagram" style="color:rgba(239,237,232,.8);display:flex;align-items:center;gap:6px;text-decoration:none;font-size:var(--step--1)">
