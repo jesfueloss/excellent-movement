@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://excellentmovementclinic.com/sitemap.xml
+Sitemap: https://www.excellentmovementclinic.com/sitemap.xml
